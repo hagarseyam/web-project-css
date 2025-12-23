@@ -1,0 +1,439 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+/* Navbar */
+.navbar {
+  background: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 40px;
+  color: rgb(18,45,88);
+}
+
+.logo a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo i {
+  margin-left: 10px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 18px;
+  color: rgb(18,45,88);
+}
+
+.nav-links a:hover {
+  color: rgb(20,155,170);
+}
+
+/* Header */
+.header {
+  position: relative;
+  height: 320px;
+  background: linear-gradient(to bottom, #0b274a, #103663);
+  border-bottom-left-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 40px;
+  overflow: hidden;
+}
+
+.header-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+}
+
+.header h2 {
+  position: relative;
+  color: white;
+  font-size: 60px;
+  opacity: 0.75;
+}
+
+/* Empty Booking */
+.empty-booking {
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #0b274a;
+}
+
+.empty-booking i {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.empty-booking p {
+  font-size: 20px;
+  font-weight: bold;
+}
+ #bookingContainer { padding: 30px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+    .empty-booking { text-align: center; color: #0b274a; font-size: 1.2rem; }
+    .booking-card { width: 70%; background: white; padding: 20px 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); position: relative; }
+    .booking-card h3 { color: #0b274a; margin-bottom: 10px; }
+    .booking-card p { margin: 5px 0; }
+    .booking-card .trip-type { font-weight: bold; color: #149baa; }
+    .delete-btn { position: absolute; top: 10px; right: 10px; background: #ff4d4f; border: none; color: white; padding: 5px 10px; border-radius: 8px; cursor: pointer; }
+    .delete-btn:hover { background: #ff1a1a; }
+
+/* Footer */
+.foot{
+    background-color: rgb(18,45,88);
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+     padding: 15px;
+}
+
+.part1{
+    display: flex;
+    flex: row;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 70px;
+}
+
+
+.links{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+.links h2:hover{
+      color: rgb(20,155,170);
+
+}
+.ul1{
+    display: flex;
+   flex-direction: column;
+    list-style: none;
+    gap: 20px;
+     text-align: center;
+}
+.ul1 li a{
+    font-size: 20px;
+    text-decoration: none;
+   color: #e0dddd;
+
+
+}
+.ul1 li a:hover{
+    color: rgb(20,155,170);
+
+
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact h2:hover{
+     color: rgb(20,155,170);
+}
+.contact pre{
+     color: #e0dddd;
+     line-height: 1.6;
+
+}
+.social{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+
+}
+.social a{
+    text-decoration: none;
+    color: #e0dddd;
+}
+.social a i{
+    font-size:25px;
+
+}
+.social a :hover{
+     color: rgb(20,155,170);
+
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about h2:hover{
+    color: rgb(20,155,170);
+
+}
+.about p{
+    font-size: 15px;
+    font-weight: 20px;
+    line-height: 1.6;
+    max-width: 400px;
+    color: #e0dddd;
+   
+}
+
+.copy, .made {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.made span {
+  color: red;
+  font-size: 22px;
+}
+.booking-list {
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.booking-card {
+  width: 70%;
+  background: white;
+  border-radius: 18px;
+  padding: 25px 35px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  border-left: 6px solid #0b274a;
+}
+
+.booking-card h3 {
+  color: #0b274a;
+  margin-bottom: 10px;
+}
+
+.booking-card p {
+  margin: 6px 0;
+}
+.footer{
+    background-color: rgb(18,45,88);
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+     padding: 15px;
+}
+
+.part1{
+    display: flex;
+    flex: row;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 70px;
+}
+
+
+.links{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+.links h2:hover{
+      color: rgb(20,155,170);
+
+}
+.ul1{
+    display: flex;
+   flex-direction: column;
+    list-style: none;
+    gap: 20px;
+     text-align: center;
+}
+.ul1 li a{
+    font-size: 20px;
+    text-decoration: none;
+   color: #e0dddd;
+
+  
+
+}
+.ul1 li a:hover{
+    color: rgb(20,155,170);
+
+
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact h2:hover{
+     color: rgb(20,155,170);
+}
+.contact pre{
+     color: #e0dddd;
+     line-height: 1.6;
+
+}
+.social{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+
+}
+.social a{
+    text-decoration: none;
+    color: #e0dddd;
+}
+.social a i{
+    font-size:25px;
+
+}
+.social a :hover{
+     color: rgb(20,155,170);
+
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about h2:hover{
+    color: rgb(20,155,170);
+
+}
+.about p{
+    font-size: 15px;
+    font-weight: 20px;
+    line-height: 1.6;
+    max-width: 400px;
+    color: #e0dddd;
+   
+}
+.credits {
+    text-align: center;
+    color: #9ca3af; 
+    margin-top: 40px;
+}
+
+ .credits span {
+    color: red;
+    font-weight: bold;
+}
+.p2{
+    font-weight: bold;
+}
+
+
+
+@media (max-width: 1024px) {
+    .header-title {
+        font-size: 48px;
+    }
+  }
+
+@media (max-width: 768px) {
+
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+        font-size: smaller;
+    }
+  
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+        font-size: smaller;
+        
+    }
+
+    .header {
+        height: 280px;
+    }
+
+    .header-title {
+        font-size: 40px;
+    }
+
+      .part1{
+        gap: 12px;
+        padding: 10px 4px;
+
+    }
+    .about p {
+        max-width: 140px;
+        font-size: 10px;
+    }
+    .about h2{
+        font-size: 12px;
+    }
+    .contact h2{
+        font-size: 12px;
+
+    }
+
+    .contact pre{
+        font-size: 10px;
+    }
+    .social{
+        gap: 15px;
+    }
+    .social a i{
+        font-size: 15px;
+    }
+    .links h2{
+        font-size: 10px;
+    }
+    .ul1 li a{
+        font-size: 10px;
+
+    }
+     
+    .caredits p{
+    font-size: 9px;
+
+    }
+    .p2{
+        font-size: 8px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .header {
+        height: 240px;
+        border-bottom-left-radius: 30px;
+    }
+
+    .header-title {
+        font-size: 48px;
+    }}

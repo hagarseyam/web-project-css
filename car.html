@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Booking</title>
+
+    <link rel="stylesheet" href="car.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="navbar-brand">
+        <h1><a href="home.html">Travelo</a> <i class="fa-solid fa-plane"></i></h1>
+    </div>
+    <ul class="navbar-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="bookings.html">Bookings</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-bg">
+        <img src="images/download (25).jpeg" alt="Car Rental">
+    </div>
+    <div class="hero-content">
+        <h2><i class="fa-solid fa-car"></i> Car Rental Booking</h2>
+    </div>
+</section>
+
+<section class="rental-options">
+    <button type="button" class="option-btn driver" id="driverBtn">With Driver</button>
+    <button type="button" class="option-btn self-drive" id="selfDriveBtn">Self Drive</button>
+</section>
+
+
+<form class="booking-form" id="bookingForm">
+
+    <label>Pick-up Location</label>
+    <select id="pickupLocation">
+        <option>Cairo</option>
+        <option>Alexandria</option>
+        <option>Giza</option>
+        <option>Dubai</option>
+        <option>Riyadh</option>
+        <option>Doha</option>
+    </select>
+
+    <label>Drop-off Location</label>
+    <select id="dropoffLocation">
+        <option>Cairo</option>
+        <option>Alexandria</option>
+        <option>Giza</option>
+        <option>Dubai</option>
+        <option>Riyadh</option>
+        <option>Doha</option>
+    </select>
+
+    <div class="date-row">
+        <div class="date-col">
+            <label>Pick-up Date</label>
+            <input type="date" id="pickupDate">
+        </div>
+        <div class="date-col">
+            <label>Return Date</label>
+            <input type="date" id="returnDate">
+        </div>
+    </div>
+
+    <label>Number of Passengers</label>
+    <input type="number" id="passengers" placeholder="Enter number">
+
+    <label>Car Type</label>
+    <select id="carType">
+        <option>Economy</option>
+        <option>SUV</option>
+        <option>Luxury</option>
+        <option>Sports</option>
+        <option>Family Van</option>
+    </select>
+
+    <button type="submit" class="rent-btn">Rent Now</button>
+</form>
+<iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55202.449160656564!2d31.224300918633593!3d30.04441958976126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c5e27b57bb%3A0x620f6f3ac92a05e1!2z2YXYsdmD2LIg2KfZhNio2K0!5e0!3m2!1sar!2seg!4v1700000000000" 
+  width="100%" 
+  height="350" 
+  class="my-6 md:my-10"
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy">
+</iframe>
+
+<footer class="foot">
+    <div class="part1">
+        <div class="about" id="about">
+            <h2>Travelo– About Us ✈️</h2>
+            <p>
+                Travelo is a modern travel agency dedicated to
+                making every trip simple, comfortable, and unforgettable.
+                We offer flight booking, hotel reservations,
+                and customized travel packages designed to fit every traveler’s needs.
+            </p>
+            <p>🎯 Our Mission: To make travel simple, accessible, and inspiring for everyone.</p>
+            <p>
+                🌍 Our Vision: To become one of the leading travel companies globally,
+                bringing people closer to the world through exceptional travel experiences.
+            </p>
+        </div>
+
+        <div class="links">
+            <h2>Quick Links</h2>
+            <ul class="ul1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <pre id="contact">
+123 Flavor Street
+Taste City, TC 12345
+Phone: (555) 123-4567
+Email: info@travelo.com
+            </pre>
+            <div class="social">
+                <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="credits">
+        <p>© 2025 Travelo. All rights reserved.</p>
+        <p class="p2">Made with <span>❤️</span> by Hagar, Mariam and Nouran</p>
+    </div>
+</footer>
+
+<script>
+const optionBtns = document.querySelectorAll(".option-btn");
+let selectedOption = "";
+
+optionBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+        optionBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedOption = btn.textContent;
+    });
+});
+
+
+const form = document.getElementById("bookingForm");
+
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const bookingData = {
+        rentalType: selectedOption,
+        pickupLocation: document.getElementById("pickupLocation").value,
+        dropoffLocation: document.getElementById("dropoffLocation").value,
+        pickupDate: document.getElementById("pickupDate").value,
+        returnDate: document.getElementById("returnDate").value,
+        passengers: document.getElementById("passengers").value,
+        carType: document.getElementById("carType").value
+    };
+
+    
+    if (!bookingData.rentalType) {
+        alert("Please select rental option");
+        return;
+    }
+
+    if (!bookingData.pickupDate || !bookingData.returnDate) {
+        alert("Please select dates");
+        return;
+    }
+
+    if (new Date(bookingData.returnDate) <= new Date(bookingData.pickupDate)) {
+        alert("Return date must be after pickup date");
+        return;
+    }
+
+    if (bookingData.passengers <= 0) {
+        alert("Enter valid passengers number");
+        return;
+    }
+
+    
+    let bookings = JSON.parse(localStorage.getItem("carBookings")) || [];
+    bookings.push(bookingData);
+    localStorage.setItem("carBookings", JSON.stringify(bookings));
+
+    alert("✅ Booking saved successfully!");
+
+    form.reset();
+    optionBtns.forEach(b => b.classList.remove("active"));
+    selectedOption = "";
+});</script>
+
+
+</body>
+</html>

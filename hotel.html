@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Your Hotel</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+   
+  <link rel="stylesheet" href="hotel.css" />
+</head>
+<script>document.addEventListener("DOMContentLoaded", function()
+ {
+  const bookBtn = document.getElementById("bookBtn");
+  bookBtn.addEventListener("click", function()
+   {
+    alert("✅ Your booking request has been submitted!");
+
+    window.location.href = "bookings.html";
+   }
+                                          );
+}
+                                                         );</script>
+
+<body>
+
+    <nav>
+       <div>
+          <h1>
+            <a href="home.html">Travelo </a>
+            <i class="fa-solid fa-plane"></i>
+          </h1>
+       </div>
+       <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+       </ul>
+    </nav>
+
+    <div class="hero">
+      <img src="images/photo_2025-11-25_12-02-12.jpg" alt="Hotel background" />
+      <h2>Book Your Hotel</h2>
+    </div>
+
+    <div class="options">
+      <button>Standard</button>
+      <button>Suite</button>
+    </div>
+
+    <div class="form">
+      <label>Destination</label>
+      <div class="input-with-icon">
+        <i class="fa-solid fa-location-dot"></i>
+        <input type="text" placeholder="Sharm El-Sheikh" />
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Check-in</label>
+          <input type="date" />
+        </div>
+        <div>
+          <label>Check-out</label>
+          <input type="date" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Guests</label>
+          <input type="number" placeholder="2" />
+        </div>
+        <div>
+          <label>Room Type</label>
+          <select>
+            <option>Standard</option>
+            <option>Deluxe</option>
+            <option>Suite</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your full name" />
+      </div>
+
+      <button id="bookBtn">Book Now</button>
+    </div>
+
+    <footer>
+      <div class="grid">
+        <div id="about">
+            <h2>Travelo– About Us ✈️</h2>
+            <p>
+              Travelo is a modern travel agency dedicated to making every trip simple, comfortable, and unforgettable. We offer flight booking, hotel reservations, and customized travel packages designed to fit every traveler’s needs. With trusted global partners and a passionate team, we ensure smooth planning, great prices, and a travel experience you’ll always remember.
+            </p>
+            <p> 🎯 Our Mission: To make travel simple, accessible, and inspiring for everyone.</p>
+            <p> 🌍 Our Vision: To become one of the leading travel companies globally.</p>
+        </div>
+
+        <div>
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Contact Us</h2>
+            <p id="contact">
+123 Flavor Street<br>
+Taste City, TC 12345<br>
+Phone: (555) 123-4567<br>
+Email: info@travelo.com
+            </p>
+            <div class="social">
+                <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+      </div>
+      <p class="bottom">© 2025 Travelo. All rights reserved.</p>
+      <div class="bottom"><p>Made with <span>❤️</span> by Hagar, Mariam and Nouran</p></div>
+    </footer>
+
+    
+    
+</body>
+</html>

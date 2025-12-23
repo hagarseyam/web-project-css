@@ -1,0 +1,448 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #f1f6fa;
+    color: #0b274a;
+    line-height: 1.6;
+}
+.navbar {
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-brand h1 {
+    font-size: 40px;
+    color: rgb(18,45,88);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-brand h1 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar-brand h1 i {
+    font-size: 36px;
+}
+
+.navbar-brand h1:hover {
+    color: rgb(20,155,170);
+}
+
+.navbar-menu {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(18,45,88);
+}
+
+.navbar-menu li a {
+    text-decoration: none;
+    color: rgb(18,45,88);
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.navbar-menu li a:hover {
+    color: rgb(20,155,170);
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    border-bottom-left-radius: 45px;
+    border-bottom-right-radius: 45px;
+    overflow: hidden;
+    color: white;
+     background: linear-gradient(to bottom, #0b274a, #103663);
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.50);
+    position: absolute;
+    inset: 0;
+     opacity: 0.75;
+    
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding-bottom: 30px;
+    text-align: center;
+   justify-content: center;
+   
+   
+  
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    opacity: 0.85;
+    justify-content: center;
+}
+
+.hero-content h2 i {
+    font-size: 40px;
+}
+
+
+.rental-options {
+    width: 320px;
+    margin: 25px auto;
+    background: #DAEDF3;
+    padding: 7px;
+    border-radius: 40px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: space-between;
+}
+
+.option-btn {
+    border: none;
+    border-radius: 50px;
+    padding: 10px 16px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.option-btn.driver {
+    background-color: #103663;
+    color: white;
+}
+
+.option-btn.driver:hover {
+    background-color: #DAEDF3;
+    color: #0b274a;
+}
+
+.option-btn.self-drive {
+    background-color: #DAEDF3;
+    color: #0b274a;
+}
+
+.option-btn.self-drive:hover {
+    background: rgba(16,54,99,0.12);
+    color: #0b274a;
+}
+
+.booking-form {
+    background-color: white;
+    width: 90%;
+    padding: 70px 70px;
+    margin: 24px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+      border-radius: 14px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.12);
+}
+
+.booking-form label {
+    font-weight: bold;
+    font-size: 16px;
+    color: #374151;
+}
+
+.select-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #DAEDF3;
+    padding: 8px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.select-wrapper select {
+    width: 100%;
+    background-color: #DAEDF3;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    height: 40px;
+    padding: 6px;
+}
+
+.date-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.date-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.booking-form input[type="date"],
+.booking-form input[type="number"],
+.booking-form select {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    background-color: #DAEDF3;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    font-size: 16px;
+}
+
+.rent-btn {
+    background-color: #103663;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.rent-btn:hover {
+    background-color: #0b274a;
+    transform: scale(0.95);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+
+.map iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    margin: 24px 0;
+}
+.foot{
+    background-color: rgb(18,45,88);
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+     padding: 15px;
+}
+
+.part1{
+    display: flex;
+    flex: row;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 70px;
+}
+
+
+.links{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+.links h2:hover{
+      color: rgb(20,155,170);
+
+}
+.ul1{
+    display: flex;
+   flex-direction: column;
+    list-style: none;
+    gap: 20px;
+     text-align: center;
+}
+.ul1 li a{
+    text-decoration: none;
+   color: #e0dddd;
+    font-size: 20px;
+
+  
+
+}
+.ul1 li a:hover{
+    color: rgb(20,155,170);
+
+
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact h2:hover{
+    color: rgb(20,155,170);
+    
+}
+.contact pre{
+     color: #e0dddd;
+     line-height: 1.6;
+
+}
+.social{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+
+}
+.social a{
+    text-decoration: none;
+    color: #e0dddd;
+}
+.social a i{
+    font-size:25px;
+
+}
+.social a :hover{
+     color: rgb(20,155,170);
+
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about h2:hover{
+    color: rgb(20,155,170);
+
+}
+.about p{
+    font-size: 15px;
+    font-weight: 20px;
+    line-height: 1.6;
+    max-width: 400px;
+    color: #e0dddd;
+   
+}
+.credits {
+    text-align: center;
+    color: #9ca3af; 
+    margin-top: 40px;
+}
+
+ .credits span {
+    color: red;
+    font-weight: bold;
+}
+.p2{
+    font-weight: bold;
+}
+
+
+@media (max-width: 1024px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .navbar-menu {
+       flex-direction: row;
+        gap: 18px;
+    }
+    .navbar-menu li a{
+          font-size: 14px;
+
+    }
+    .rental-options {
+        flex-direction: row;
+        gap: 10px;
+        max-width: 200px;
+    }
+    .option-btn {
+    
+    font-size: 10px;
+   
+}
+
+    .date-row {
+        flex-direction: column;
+    }
+    .hero-content {
+  padding: 14px;
+   
+   
+  
+}
+    .hero-content h2 {
+    font-size: 28px;
+   
+    
+}
+
+    .part1{
+        gap: 12px;
+        padding: 10px 4px;
+
+    }
+    .about p {
+        max-width: 140px;
+        font-size: 10px;
+    }
+    .about h2{
+        font-size: 12px;
+    }
+    .contact h2{
+        font-size: 12px;
+
+    }
+
+    .contact pre{
+        font-size: 10px;
+    }
+    .social{
+        gap: 15px;
+    }
+    .social a i{
+        font-size: 15px;
+    }
+    .links h2{
+        font-size: 10px;
+    }
+    .ul1 li a{
+        font-size: 10px;
+
+    }
+    .caredits p{
+    font-size: 9px;
+
+    }
+    .p2{
+        font-size: 8px;
+    }
+
+}
+

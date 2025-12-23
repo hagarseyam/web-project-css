@@ -1,0 +1,508 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+body {
+    background-color: #f3f4f6;
+}
+
+
+nav {
+    width: 100%;
+    padding: 16px 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    justify-content: space-between;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: 20;
+}
+
+
+nav h1 {
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 48px;
+    transition: color 0.2s;
+}
+
+nav h1 i {
+    font-size: 30px;
+}
+
+nav h1:hover {
+    color: rgb(20, 155, 170);
+}
+
+.logo {
+    text-decoration: none;
+    color: inherit;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+
+    color: white;
+    font-size: 20px;
+    justify-content: space-between;
+    padding-right: 20px;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover {
+    color: rgb(20, 155, 170);
+
+}
+
+.sign-in {
+    background-color: rgb(20, 155, 170);
+    border-radius: 9999px;
+    width: 80px;
+
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sign-in a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.2s;
+
+
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 250vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(230, 244, 246);
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.40);
+    border-bottom-left-radius: 800px ;
+    border-bottom-right-radius: 800px;
+    overflow: hidden;
+}
+
+.content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: white;
+    max-width: 800px;
+    padding: 0 16px;
+
+    margin-top: 80px;
+
+
+}
+
+.hero h1 {
+    font-size: 80px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 24px;
+    margin-bottom: 24px;
+}
+
+.a1 {
+    background-color: white;
+    color: rgb(18, 45, 88);
+    font-weight: bold;
+    padding: 12px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.a1:hover {
+    background-color: rgb(18, 45, 88);
+    color: white;
+}
+
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    padding: 64px 0;
+    background-color: rgb(230, 244, 246);
+   
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.services i {
+    color: white;
+    background-color: rgb(18, 45, 88);
+    padding: 8px;
+    border-radius: 9999px;
+    font-size: 32px;
+    transition: all 0.3s;
+}
+
+.services a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.services i:hover {
+    transform: scale(0.9);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.services h1 {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(18, 45, 88);
+    transition: color 0.2s;
+}
+
+.services h1:hover {
+    color: rgb(20, 155, 170);
+}
+
+
+.destinations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    background-color: white;
+    flex-direction: row;
+    padding-bottom: 20px;
+    padding-top: 30px;
+    
+}
+
+.destinations .destination {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.destinations img {
+    width: 320px;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: all 0.8s;
+}
+
+.destinations img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.destinations h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: rgb(18, 45, 88);
+}
+
+.destinations p {
+    font-size: 16px;
+    color: rgb(18, 45, 88);
+}
+
+
+.foot {
+    background-color: rgb(18, 45, 88);
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+    padding: 15px;
+}
+
+.part1 {
+    display: flex;
+    flex: row;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 70px;
+}
+
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.links h2:hover {
+    color: rgb(20, 155, 170);
+
+}
+
+.ul1 {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 20px;
+    text-align: center;
+}
+
+.ul1 li a {
+    font-size: 20px;
+    text-decoration: none;
+    color: #e0dddd;
+
+
+
+}
+
+.ul1 li a:hover {
+    color: rgb(20, 155, 170);
+
+
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact h2:hover {
+    color: rgb(20, 155, 170);
+}
+
+.contact pre {
+    color: #e0dddd;
+    line-height: 1.6;
+
+}
+
+.social {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+
+}
+
+.social a {
+    text-decoration: none;
+    color: #e0dddd;
+}
+
+.social a i {
+    font-size: 25px;
+
+}
+
+.social a :hover {
+    color: rgb(20, 155, 170);
+
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about h2:hover {
+    color: rgb(20, 155, 170);
+
+}
+
+.about p {
+    font-size: 15px;
+    font-weight: 20px;
+    line-height: 1.6;
+    max-width: 400px;
+    color: #e0dddd;
+
+}
+
+.credits {
+    text-align: center;
+    color: #9ca3af;
+    margin-top: 40px;
+}
+
+.credits span {
+    color: red;
+    font-weight: bold;
+}
+
+.p2 {
+    font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 10px;
+
+    }
+
+
+
+    .logo {
+
+        font-size: 40px;
+
+    
+}
+
+.hero {
+    height: 110vh;
+}
+
+.hero img {
+    height: 100vh;
+}
+
+.hero h1 {
+    font-size: 30px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.services {
+    flex-direction: row;
+    gap: 40px;
+}
+
+.service a h1 {
+    font-size: 15px;
+}
+
+.service i {
+    font-size: 20px;
+}
+
+.destinations {
+
+    gap: 32px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+
+}
+
+.destinations img {
+    width: 280px;
+
+}
+
+.destinations h1 {
+    font-size: 25px;
+
+}
+
+.destinations p {
+    font-size: 11px;
+    color: rgb(18, 45, 88);
+}
+
+.part1 {
+    gap: 12px;
+    padding: 10px 4px;
+
+}
+
+.about p {
+    max-width: 140px;
+    font-size: 10px;
+}
+
+.about h2 {
+    font-size: 12px;
+}
+
+.contact h2 {
+    font-size: 12px;
+
+}
+
+.contact pre {
+    font-size: 10px;
+}
+
+.social {
+    gap: 15px;
+}
+
+.social a i {
+    font-size: 15px;
+}
+
+.links h2 {
+    font-size: 10px;
+}
+
+.ul1 li a {
+    font-size: 10px;
+
+}
+
+.caredits p {
+    font-size: 10px;
+
+}
+
+.p2 {
+    font-size: 10px;
+}}

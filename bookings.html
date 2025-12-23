@@ -1,0 +1,137 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="booking flight, cars and hotels" />
+<meta name="keywords" content="book, flight, car, hotel, travelo, travel" />
+
+<title>My Bookings</title>
+<link rel="icon" type="image/png" href="t.png" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="bookings.css">
+  <style>
+   
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 class="logo"><a href="home.html">Travelo</a> <i class="fa-solid fa-plane"></i></h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="bookings.html">Bookings</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+ <header class="header">
+    <img src="images/photo_2025-11-24_22-07-07.jpg" class="header-bg">
+    <h2 class="header-title">My Bookings</h2>
+    
+  </header>
+
+  <section id="bookingContainer"></section>
+
+
+<footer class="foot">
+        <div class="part1">
+        <div class="about" id="about">
+           <h2>Travelo– About Us ✈️</h2>
+            <p>
+Travelo is a modern travel agency dedicated to
+ making every trip simple, comfortable, and unforgettable.
+We offer flight booking, hotel reservations,
+and customized travel packages designed to fit every traveler’s needs.</p>
+ <p>🎯 Our Mission: To make travel simple, accessible, and inspiring for everyone.</p>
+            <p>
+🌍 Our Vision: To become one of the leading travel companies globally,
+bringing people closer to the world through exceptional travel experiences.</p>
+        </div>
+<div class="links">
+            <h2>Quick Links</h2>
+            <ul class="ul1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <pre id="contact">
+123 Flavor Street
+Taste City, TC 12345
+Phone: (555) 123-4567
+Email: info@travelo.com
+            </pre>
+            <div class="social">
+                <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        </div>
+
+        <div class="credits">
+            <p>© 2025 Travelo. All rights reserved.</p>
+            <p class="p2">Made with <span>❤️</span> by Hagar, Mariam and Nouran</p>
+        </div>
+    </footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const container = document.getElementById("bookingContainer");
+    
+    function renderBookings() {
+        let bookings = JSON.parse(localStorage.getItem("bookings"))  ||[];
+        if (!Array.isArray(bookings)) bookings = [];
+
+        container.innerHTML = "";
+
+        if (bookings.length === 0) {
+            container.innerHTML = `
+                <i class="fa-solid fa-triangle-exclamation" style="font-size:3rem;color:#2E4768;"></i>
+                <p style="color:#2E4768;">No Booking Yet ...</p>
+            `;
+            return;
+        }
+
+        bookings.forEach((b,i)=>{
+            const card = document.createElement("div");
+            card.classList.add("booking-card");
+            card.innerHTML = `
+                <h3><i class="fa-solid fa-id-card"></i> Booking #${i+1}</h3>
+                <p class="trip-type">${b.tripType === "round" ? "Round Trip" : "One Way"}</p>
+                <p><b><i class="fa-solid fa-plane-departure"></i> From:</b> ${b.from}</p>
+                <p><b><i class="fa-solid fa-plane-arrival"></i> To:</b> ${b.to}</p>
+                <p><b><i class="fa-solid fa-calendar-day"></i> Departure:</b> ${b.departure}</p>
+                <p><b><i class="fa-solid fa-calendar-check"></i> Return:</b> ${b.returnDate || "One Way"}</p>
+                <p><b><i class="fa-solid fa-users"></i> Passengers:</b> ${b.passengers}</p>
+                <p><b>Class:</b> ${b.flightClass}</p>
+                <button class="delete-btn" data-index="${i}">Delete</button>
+            `;
+            container.appendChild(card);
+        });
+          
+        
+        document.querySelectorAll(".delete-btn").forEach(btn => {
+            btn.addEventListener("click", (e)=>{
+                const idx = parseInt(e.target.dataset.index);
+                bookings.splice(idx,1);
+                localStorage.setItem("bookings", JSON.stringify(bookings));
+                renderBookings(); 
+            });
+        });
+    }
+
+    renderBookings();
+});
+</script>
+
+</body>
+</html>

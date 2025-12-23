@@ -1,0 +1,259 @@
+body{
+    overflow-x: hidden;
+ }
+ body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0;
+}
+
+ 
+nav {
+  max-width: 100%;  
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow-x: hidden;
+  flex-wrap: wrap;
+}
+
+nav h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: rgb(18,45,88);
+  transition: color 0.3s;
+}
+nav h1:hover { color: rgb(20,155,170); }
+nav h1 a { text-decoration: none; color: inherit; }
+nav h1 i {
+  font-size: 40px;
+  color: rgb(18,45,88);
+  transition: color 0.3s;
+}
+nav h1 i:hover { color: rgb(20,155,170); }
+
+nav ul {
+  display: flex;
+  gap: 40px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: rgb(18,45,88);
+  list-style: none;
+}
+nav ul a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s;
+}
+nav ul a:hover { color: rgb(20,155,170); }
+
+ 
+.hero {
+  position: relative;
+  height: 20rem;
+  background: linear-gradient(to bottom, #0b274a, #103663);
+  border-bottom-left-radius: 40px;
+  color: white;
+  padding: 24px;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+}
+.hero h2 {
+  position: relative;
+  font-size: 3.75rem;
+  font-weight: bold;
+  opacity: 0.7;
+  bottom: 28px;
+  left: 8px;
+}
+
+ 
+.options {
+  background: #DAEDF3;
+  border-radius: 9999px;
+  width: 300px;
+  height: 50px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.options button {
+  border-radius: 9999px;
+  font-weight: bold;
+  font-size: 1.125rem;
+  padding: 8px;
+  transition: all 0.3s ease;
+}
+.options button:first-child {
+  background: #103663;
+  color: white;
+  width: 120px;
+  border: none;
+}
+.options button:first-child:hover {
+  background: #DAEDF3;
+  color: #0b274a;
+  transform: scale(1.02);
+  width: 100px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+.options button:last-child {
+  background: #DAEDF3;
+  color: #0b274a;
+  width: 120px;
+  border: none;
+}
+.options button:last-child:hover {
+  background: #103663;
+  color: white;
+  transform: scale(1.02);
+  width: 110px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+ 
+.form {
+  margin: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form label {
+  font-size: 1.125rem;
+  font-weight: bold;
+  color: #374151;
+}
+.form input, .form select {
+  background: #DAEDF3;
+  border-radius: 6px;
+  padding: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border: none;
+  width: 100%;
+}
+.form .row {
+  display: flex;
+  gap: 20px;
+}
+.form .row > div { flex: 1; }
+
+.input-with-icon {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:#DAEDF3;
+  border-radius:6px;
+  box-shadow:0 2px 4px rgba(0,0,0,0.1);
+  padding:8px;
+}
+
+.form button {
+  background: #103663;
+  color: white;
+  border-radius: 12px;
+  padding: 16px 32px;
+  font-weight: bold;
+  font-size: 1.25rem;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: none;
+  align-self: center;
+}
+.form button:hover {
+  background: #0b274a;
+  transform: scale(0.95);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+footer {
+  background: rgb(18,45,88);
+  color: white;
+  padding: 48px 120px;
+}
+footer .grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+@media(min-width:768px){
+  footer .grid { grid-template-columns: repeat(3,1fr); }
+}
+footer h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+footer h2:hover { color: teal; }
+footer p, footer li, footer a {
+  color: #d1d5db;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+footer a:hover, footer p:hover { color: teal; }
+footer ul { list-style: none; padding: 0; }
+footer .social {
+  display: flex;
+  gap: 16px;
+  font-size: 1.25rem;
+}
+footer .bottom {
+  text-align: center;
+  color: #9ca3af;
+  margin-top: 40px;
+}
+footer .bottom span {
+  color: red;
+  font-size: 1.5rem;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 16px;
+    font-size: 1rem;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .form .row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  footer .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .options {
+    flex-direction: column;
+    width: 200px;
+    height: auto;
+    gap: 20px;
+    padding: 10px;
+  }
+}
